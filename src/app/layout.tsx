@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Inter, Geist_Mono } from "next/font/google";
 import { ClerkProvider } from "@clerk/nextjs";
@@ -16,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Slang",
+  title: "Slang - AI Voice Agent Platform",
   description: "AI Voice Agent Platform",
 };
 
